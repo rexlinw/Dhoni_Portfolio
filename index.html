@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081629">
+  <meta name="description" content="An independent visual tribute to MS Dhoni — captain, finisher, and Chennai's Thala.">
+  <title>MS Dhoni — The Legacy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <div class="intro-screen" id="introScreen">
+    <div class="intro-top"><span>AN INDEPENDENT TRIBUTE</span><span>RANCHI · INDIA</span></div>
+    <div class="intro-center">
+      <span class="intro-kicker">THE STORY OF A CAPTAIN</span>
+      <div class="intro-seven">07</div>
+      <h1>MAHENDRA<br><i>SINGH DHONI</i></h1>
+      <button class="enter-button" id="enterButton" type="button"><span>ENTER THE LEGACY</span><b>↗</b></button>
+      <button class="intro-skip" id="introSkip" type="button">SKIP INTRO ↓</button>
+    </div>
+    <div class="intro-bottom"><span>CALM IN THE CHAOS</span><span>SCROLL LESS. FEEL MORE.</span></div>
+    <div class="intro-progress"><span></span></div>
+  </div>
+
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="The Legacy home"><span class="logo-seven">7</span><span>THE<br>LEGACY</span></a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#story">THE STORY</a><a href="#timeline">THE JOURNEY</a><a href="#csk">YELLOW LOVE</a><a href="#gallery">GALLERY</a>
+    </nav>
+    <a class="header-cta" href="#legacy">THE LEGACY <span>↗</span></a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Open menu"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image-wrap">
+        <img class="hero-image" src="assets/dhoni-mandar.jpg" alt="MS Dhoni at a Mumbai event in 2024" fetchpriority="high">
+        <div class="hero-image-shade"></div>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="pulse"></span> THE MAN · THE MYTH · THE FINISHER</p>
+        <h2>CALM<br>IN THE<br><em>CHAOS.</em></h2>
+        <div class="hero-lower">
+          <p>Some moments make a player.<br><strong>Some players make history.</strong></p>
+          <a href="#story" class="round-arrow" aria-label="Scroll to story">↓</a>
+        </div>
+      </div>
+      <div class="hero-side-note">MAHENDRA SINGH DHONI <span>·</span> 07</div>
+      <div class="hero-bottomline"><span>01 / THE BEGINNING</span><span>SCROLL TO EXPLORE ↓</span></div>
+      <div class="hero-outline">DHONI</div>
+    </section>
+
+    <section class="manifesto section" id="story">
+      <div class="section-meta"><span>01 — THE STORY</span><span>FROM RANCHI, WITH BELIEF</span></div>
+      <div class="manifesto-grid">
+        <div class="manifesto-title"><p class="eyebrow dark-eyebrow">NOT AN OVERNIGHT STORY</p><h2>MADE<br>OF <em>GRIT.</em></h2></div>
+        <div class="manifesto-copy">
+          <p class="lead">A small-town boy. A fearless game. A mind that never rushed the moment.</p>
+          <p>Mahendra Singh Dhoni's journey was never about fitting into a mould. From the railways to the international stage, he built his own way of playing — instinctive, unshaken and unmistakably his.</p>
+          <p>He made finishing an art, leadership look effortless, and the number seven mean something to millions.</p>
+          <div class="signature">MSD <span>07</span><small>THE RANCHI ORIGINAL</small></div>
+        </div>
+      </div>
+      <div class="manifesto-photo">
+        <img src="assets/dhoni-jaydeep.jpg" alt="MS Dhoni during an advertisement shoot in 2014" loading="lazy">
+        <div class="photo-caption"><span>THE WORK BEFORE THE MOMENT</span><span>2009 / TRAINING</span></div>
+      </div>
+    </section>
+
+    <section class="statement">
+      <div class="statement-mark">“</div>
+      <p>PRESSURE IS A PRIVILEGE.<br><em>THE MOMENT IS YOURS.</em></p>
+      <span>THE CAPTAIN COOL MINDSET</span>
+    </section>
+
+    <section class="timeline-section section" id="timeline">
+      <div class="section-meta"><span>02 — THE JOURNEY</span><span>SELECT A YEAR TO EXPLORE</span></div>
+      <div class="section-heading"><h2>BUILT IN<br><em>BIG MOMENTS.</em></h2><p>Not just a timeline. A collection of turning points that shaped a generation of cricket.</p></div>
+      <div class="timeline-layout">
+        <div class="timeline-list" role="tablist" aria-label="Dhoni career milestones">
+          <button class="timeline-stop active" data-year="2004" role="tab" aria-selected="true"><span>2004</span><b>THE ARRIVAL</b><i>↗</i></button>
+          <button class="timeline-stop" data-year="2007" role="tab" aria-selected="false"><span>2007</span><b>THE FIRST WORLD TITLE</b><i>↗</i></button>
+          <button class="timeline-stop" data-year="2011" role="tab" aria-selected="false"><span>2011</span><b>THE SIX THAT ECHOED</b><i>↗</i></button>
+          <button class="timeline-stop" data-year="2013" role="tab" aria-selected="false"><span>2013</span><b>THE FINAL PIECE</b><i>↗</i></button>
+          <button class="timeline-stop" data-year="2020" role="tab" aria-selected="false"><span>2020</span><b>THE INTERNATIONAL FAREWELL</b><i>↗</i></button>
+        </div>
+        <article class="timeline-detail" aria-live="polite">
+          <div class="detail-image" id="detailImage">
+            <img src="assets/dhoni-mandar.jpg" alt="MS Dhoni at a Mumbai event in 2024" id="timelinePhoto" loading="lazy">
+            <span class="detail-year" id="detailYear">2004</span>
+          </div>
+          <div class="detail-text"><span class="detail-kicker" id="detailKicker">THE BEGINNING</span><h3 id="detailTitle">A NEW NAME<br>ON THE SCORECARD.</h3><p id="detailBody">Dhoni makes his international debut against Bangladesh, beginning a journey that would redefine the role of an Indian wicketkeeper-batter.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="csk-section" id="csk">
+      <div class="csk-image">
+        <img src="assets/csk-match.jpg" alt="Chennai Super Kings playing in the 2018 IPL" loading="lazy">
+        <div class="csk-image-shade"></div>
+        <div class="csk-stamp">WHISTLE<br>PODU!</div>
+      </div>
+      <div class="csk-content">
+        <div class="section-meta"><span>03 — THE YELLOW CHAPTER</span><span>CHENNAI, FOREVER</span></div>
+        <p class="eyebrow"><span class="pulse yellow-pulse"></span> ONE CITY. ONE COLOUR. ONE THALA.</p>
+        <h2>HOME IS<br><em>YELLOW.</em></h2>
+        <p class="csk-lead">Some bonds go beyond the boundary. Chennai didn't just find a captain. It found its Thala.</p>
+        <p class="csk-body">The roar at Chepauk, the sea of yellow, the trust built season after season — Dhoni and Chennai became a story of belonging. A connection that feels bigger than cricket.</p>
+        <div class="csk-facts"><div><strong>05</strong><span>IPL TITLES AS CSK CAPTAIN</span></div><div><strong>07</strong><span>THE NUMBER THAT BECAME A SYMBOL</span></div></div>
+        <a class="csk-link" href="#gallery">FEEL THE YELLOW <span>↗</span></a>
+      </div>
+      <div class="csk-watermark">CHENNAI</div>
+    </section>
+
+    <section class="stats-section section" id="numbers">
+      <div class="section-meta"><span>04 — THE NUMBERS</span><span>THE RECORD BOOK, REIMAGINED</span></div>
+      <div class="section-heading"><h2>NUMBERS<br><em>THAT SPEAK.</em></h2><p>Milestones tell one story. The feeling he left behind tells another.</p></div>
+      <div class="stats-grid">
+        <div class="stat-card stat-dark"><span class="stat-label">THE ICONIC NUMBER</span><strong class="count" data-count="7">0</strong><span class="stat-note">A number worn with pride.</span><span class="stat-bg">7</span></div>
+        <div class="stat-card"><span class="stat-label">ICC TROPHIES AS CAPTAIN</span><strong class="count" data-count="3">0</strong><span class="stat-note">T20 World Cup · World Cup · Champions Trophy</span></div>
+        <div class="stat-card"><span class="stat-label">IPL TITLES AS CSK CAPTAIN</span><strong class="count" data-count="5">0</strong><span class="stat-note">A dynasty in yellow.</span></div>
+        <div class="stat-card"><span class="stat-label">YEARS IN INTERNATIONAL CRICKET</span><strong class="count" data-count="16">0</strong><span class="stat-note">2004 — 2020. A defining era.</span></div>
+      </div>
+      <p class="fine-print">Career milestones are presented as a fan tribute. Please verify figures before commercial or editorial publication.</p>
+    </section>
+
+    <section class="gallery-section section" id="gallery">
+      <div class="section-meta"><span>05 — THE GALLERY</span><span>SELECT A FRAME TO GO FULL SCREEN</span></div>
+      <div class="section-heading"><h2>THE GAME.<br><em>THE MAN.</em></h2><p>Moments, moods and memories. Open a frame to view it in full.</p></div>
+      <div class="gallery-grid">
+        <button class="gallery-item gallery-large" data-full="assets/dhoni-mandar.jpg" data-caption="MS Dhoni · Mumbai event · 2024"><img src="assets/dhoni-mandar.jpg" alt="MS Dhoni at a Mumbai event in 2024" loading="lazy"><span class="gallery-index">01 / 04</span><span class="gallery-caption">THE ARRIVAL <i>↗</i></span></button>
+        <button class="gallery-item" data-full="assets/dhoni-jaydeep.jpg" data-caption="MS Dhoni · Advertisement shoot · 2014"><img src="assets/dhoni-jaydeep.jpg" alt="MS Dhoni during an advertisement shoot in 2014" loading="lazy"><span class="gallery-index">02 / 04</span><span class="gallery-caption">THE PREPARATION <i>↗</i></span></button>
+        <button class="gallery-item" data-full="assets/dhoni-ministry.jpg" data-caption="MS Dhoni · Ministry of Defence event · 2011"><img src="assets/dhoni-ministry.jpg" alt="MS Dhoni at a Ministry of Defence event in 2011" loading="lazy"><span class="gallery-index">03 / 04</span><span class="gallery-caption">THE CHAMPION <i>↗</i></span></button>
+        <button class="gallery-item" data-full="assets/dhoni-lpu.jpg" data-caption="MS Dhoni · LPU event · 2016"><img src="assets/dhoni-lpu.jpg" alt="MS Dhoni at Lovely Professional University in 2016" loading="lazy"><span class="gallery-index">04 / 04</span><span class="gallery-caption">THE ICON <i>↗</i></span></button>
+      </div>
+    </section>
+
+    <section class="legacy-section" id="legacy">
+      <div class="legacy-photo"><img src="assets/dhoni-2016.jpg" alt="MS Dhoni portrait" loading="lazy"></div>
+      <div class="legacy-content"><p class="eyebrow"><span class="pulse"></span> THE LEGACY IS STILL IN PLAY</p><h2>NOT JUST<br>A PLAYER.<br><em>A FEELING.</em></h2><p>For the calm in the chaos.<br>For the belief in the impossible.<br>For the memories that stay.</p><a href="#home" class="back-top">BACK TO THE TOP <span>↑</span></a></div>
+      <footer class="site-footer"><span>MS DHONI / AN INDEPENDENT FAN TRIBUTE</span><span>MADE WITH RESPECT · 2026</span><a href="CREDITS.md">PHOTO CREDITS ↗</a></footer>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close gallery">×</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">←</button>
+    <figure><img id="lightboxImage" src="" alt=""><figcaption id="lightboxCaption"></figcaption></figure>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Next image">→</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
